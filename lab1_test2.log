@@ -1,0 +1,4 @@
+2026-05-11 03:59:23,530 | INFO | Logger initialized
+2026-05-11 03:59:23,531 | INFO | Raw input received: (False, True, True)
+2026-05-11 03:59:23,531 | INFO | Sanitized input: a=0.0, b=1.0, c=1.0
+2026-05-11 03:59:23,531 | ERROR | Coefficient 'a' cannot be 0 for a quadratic equation.
